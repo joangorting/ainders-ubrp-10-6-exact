@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these verified exact solutions, LRAT lower-bound certificates, or solver code, please cite this release."
+type: software
+title: "Certified Exact Solutions and CakeML-Verified Lower Bounds for Caserta 10-6 Unrestricted Block Relocation Problem (H+2)"
+authors:
+  - family-names: "Houlberg"
+    given-names: "Anders"
+    affiliation: "Ainders (ainders.dk)"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: "MIT"
+keywords:
+  - "Block Relocation Problem"
+  - "Unrestricted BRP"
+  - "AutoStore"
+  - "SAT"
+  - "LRAT"
+  - "CakeML"
+  - "cake_lpr"
+  - "Exact Optimization"
+  - "Caserta Benchmark"
+  - "Ainders"

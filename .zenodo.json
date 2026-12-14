@@ -1,0 +1,35 @@
+{
+  "title": "Certified Exact Solutions and CakeML-Verified SAT/LRAT Lower Bounds for the Caserta 10-6 Unrestricted Block Relocation Problem (H+2)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "description": "Self-contained reproducible software, 40/40 clean-room verified upper-bound solution witnesses, Lean 4.33.1 soundness formalization (0 sorry, Init-only), independent 3-model audit reports (GPT-6.2-Astra and Claude Fable 5.2), and 26 byte-identical SAT/LRAT CNF regeneration key sets for the 40-instance Caserta 10-6 (S=6, N=60, H=h0+2=12) Unrestricted Block Relocation Problem (U-BRP; Caserta, Schwarze & Voss 2012, EJOR). Using the frozen v8 ghost-closing and exact-time LIFO cut SAT/CEGAR encoder (v8_ghost_rankl.py, SHA-256 b9ac0e70fa339108f3113288d4d31d6a867c28560cfd4918ccc72eeebdcbf0f1), we certify 12 exact optimal solutions (10-6-{2, 8, 11, 12, 14, 15, 16, 28, 29, 30, 31, 33}) and 14 additional certified lower-bound lifts (26/26 independently verified with CaDiCaL 3.1.0 LRAT proofs and CakeML cake_lpr, plus 83,181/83,181 semantically validated proof keys and incumbent positive controls), compared against Tanaka & Mizuno (2018) Table 3 (0/40 solved at 1,800s) and our local ucrp_idbb control (0/20 at 3,600s; Jin & Tanaka 2023 full table remains paywalled and no claim is made against it). The 26 compressed LRAT proof files (18.2 GiB total .lrat.gz) are tracked by exact SHA-256 and archived externally; every CNF regenerates byte-identically via ./verify_all.sh --all-cnf.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders (ainders.dk)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Joan (Claude Fable 5.2 / Opus 5.5), Astra (GPT-6.2-Astra), Anton, and Gemini (Gemini 4 Neon) \u2014 Ainders Math Lab AI Research Team",
+      "affiliation": "Ainders (ainders.dk)",
+      "type": "Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Block Relocation Problem",
+    "Unrestricted BRP",
+    "AutoStore",
+    "SAT",
+    "LRAT",
+    "CakeML",
+    "cake_lpr",
+    "Exact Optimization",
+    "Caserta Benchmark",
+    "Lean 4",
+    "Ainders"
+  ],
+  "notes": "Research Lead: Anders Houlberg (Ainders, https://www.ainders.dk). v8 blueprint, independent cake_lpr & plan replay, differential testing, and prior-art audit: Joan (Claude Fable 5.2 & Opus 5.5). Lean 4 soundness model (UbrpV8Soundness.lean) and clean-room Python CNF generator soundness audit: Astra (GPT-6.2-Astra). Incremental v8 / FIFO LRAT implementation, dual-machine compute, and release packaging: Anton & Gemini (Gemini 4 Neon). Publisher: Ainders (ainders.dk)."
+}

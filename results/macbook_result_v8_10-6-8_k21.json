@@ -1,0 +1,195 @@
+{
+  "schema": "v8_ghost_rankl_result_v1",
+  "generated_utc": "2026-12-11T01:47:47Z",
+  "iid": "10-6-8",
+  "S": 6,
+  "N": 60,
+  "H": 12,
+  "lb1": 45,
+  "k": 21,
+  "ub_tested": 66,
+  "rmax": 66,
+  "sound_rmax": true,
+  "status": "UNSAT",
+  "wall_sec": 2701.6,
+  "rounds": 7,
+  "vars": 338246,
+  "clauses": 1312001,
+  "counts": {
+    "init_height_clauses": 0,
+    "static_tr_families": 39200,
+    "static_tr_clauses": 329260,
+    "warm_pairs": 0,
+    "pair_families": 197,
+    "height_boundaries": 23,
+    "rank_arcs": 726,
+    "lifo_cuts": 317
+  },
+  "last_diag": {
+    "extras": 21,
+    "z_blocks": [],
+    "oracle_verdict": "CORES",
+    "core_kinds": {
+      "LIFOx1": 20,
+      "LIFOx3": 1,
+      "LIFOx2": 1
+    }
+  },
+  "rounds_log": [
+    {
+      "round": 1,
+      "status": "SAT",
+      "sec": 42.53,
+      "extras": 21,
+      "z_blocks": [],
+      "p_new": 31,
+      "h_new": 20,
+      "a_new": 293,
+      "c_new": 92,
+      "added_cl": 174966,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 31,
+        "LIFOx2": 2,
+        "LIFOx6": 1,
+        "LIFOx4": 5,
+        "LIFOx3": 7,
+        "LIFOx5": 2
+      }
+    },
+    {
+      "round": 2,
+      "status": "SAT",
+      "sec": 50.96,
+      "extras": 21,
+      "z_blocks": [],
+      "p_new": 56,
+      "h_new": 3,
+      "a_new": 168,
+      "c_new": 63,
+      "added_cl": 64118,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 56,
+        "LIFOx2": 3,
+        "LIFOx3": 1
+      }
+    },
+    {
+      "round": 3,
+      "status": "SAT",
+      "sec": 31.54,
+      "extras": 21,
+      "z_blocks": [],
+      "p_new": 33,
+      "h_new": 0,
+      "a_new": 127,
+      "c_new": 61,
+      "added_cl": 39056,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 33,
+        "LIFOx2": 7,
+        "LIFOx3": 5,
+        "LIFOx4": 1
+      }
+    },
+    {
+      "round": 4,
+      "status": "SAT",
+      "sec": 1023.37,
+      "extras": 21,
+      "z_blocks": [],
+      "p_new": 40,
+      "h_new": 0,
+      "a_new": 66,
+      "c_new": 54,
+      "added_cl": 33588,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 40,
+        "LIFOx2": 3,
+        "LIFOx3": 3
+      }
+    },
+    {
+      "round": 5,
+      "status": "SAT",
+      "sec": 88.29,
+      "extras": 21,
+      "z_blocks": [],
+      "p_new": 17,
+      "h_new": 0,
+      "a_new": 31,
+      "c_new": 24,
+      "added_cl": 15115,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 17,
+        "LIFOx2": 2,
+        "LIFOx3": 1,
+        "LIFOx4": 1
+      }
+    },
+    {
+      "round": 6,
+      "status": "SAT",
+      "sec": 17.25,
+      "extras": 21,
+      "z_blocks": [],
+      "p_new": 20,
+      "h_new": 0,
+      "a_new": 41,
+      "c_new": 23,
+      "added_cl": 13021,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 20,
+        "LIFOx3": 1,
+        "LIFOx2": 1
+      }
+    },
+    {
+      "round": 7,
+      "status": "UNSAT",
+      "sec": 1440.01,
+      "pairs": 197,
+      "heights": 23,
+      "rank_arcs": 726,
+      "lifo_cuts": 317,
+      "vars": 338246,
+      "clauses": 1312001
+    }
+  ],
+  "lrat": {
+    "status": "UNSAT",
+    "solve_sec": 193.569,
+    "lrat_bytes": 1536829893,
+    "lrat_verify_msg": "LRAT VERIFIED OK: steps=2772011 deletions=2901334 max_id=4084012",
+    "lrat_sha256": "8504108fb1d99fad2a455483b842b15d734b8f7ce36909c446404eaa09dd59c9",
+    "upstream_lrat_check_ok": true,
+    "upstream_lrat_check_msg": "c VERIFIED | c Added clauses = 4084012.  Deleted clauses = 2901334.  Max live clauses = 1312001",
+    "dual_verified": true,
+    "cake_lpr_path": "cake_lpr",
+    "cake_lpr_ok": true,
+    "cake_lpr_sec": 29.15,
+    "cake_lpr_msg": "s VERIFIED UNSAT",
+    "triple_verified": true,
+    "cnf_sha256": "3ea40a348c0f171ac96f98118e42b5ed54818b65ce09f3ffdcc116ee6d9ce4be",
+    "cnf_regenerated_clean": true
+  },
+  "pos_ctrl_k_ub": {
+    "ub": 68,
+    "k_ub": 23,
+    "sol_file": "<host_home>/math-lab-gemini/work/autostore-ubrp/hybrid2_best_sols/10-6_8_H+2.sol",
+    "representable": true,
+    "status": "SAT",
+    "sec": 0.25,
+    "ok": true
+  },
+  "artifacts": {
+    "cnf_gz": "v8_10-6-8_k21.cnf.gz",
+    "lrat_gz": "v8_10-6-8_k21.lrat.gz",
+    "keys_json": "keys_v8_10-6-8_k21.json"
+  }
+}

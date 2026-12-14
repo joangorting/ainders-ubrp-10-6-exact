@@ -1,0 +1,292 @@
+{
+  "schema": "v8_ghost_rankl_result_v1",
+  "generated_utc": "2026-12-10T14:00:02Z",
+  "iid": "10-6-2",
+  "S": 6,
+  "N": 60,
+  "H": 12,
+  "lb1": 41,
+  "k": 16,
+  "ub_tested": 57,
+  "rmax": 57,
+  "sound_rmax": true,
+  "status": "UNSAT",
+  "wall_sec": 323.9,
+  "rounds": 13,
+  "vars": 349322,
+  "clauses": 1426419,
+  "counts": {
+    "init_height_clauses": 0,
+    "static_tr_families": 41880,
+    "static_tr_clauses": 467625,
+    "warm_pairs": 153,
+    "pair_families": 357,
+    "height_boundaries": 29,
+    "rank_arcs": 888,
+    "lifo_cuts": 164
+  },
+  "last_diag": {
+    "extras": 16,
+    "z_blocks": [],
+    "oracle_verdict": "CORES",
+    "core_kinds": {
+      "LIFOx1": 12
+    }
+  },
+  "rounds_log": [
+    {
+      "round": 1,
+      "status": "SAT",
+      "sec": 3.16,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 58,
+      "h_new": 0,
+      "a_new": 245,
+      "c_new": 12,
+      "added_cl": 24169,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 12
+      }
+    },
+    {
+      "round": 2,
+      "status": "SAT",
+      "sec": 4.29,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 5,
+      "h_new": 8,
+      "a_new": 134,
+      "c_new": 31,
+      "added_cl": 68841,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 5,
+        "LIFOx5": 1,
+        "LIFOx2": 2,
+        "LIFOx4": 2,
+        "LIFOx6": 1,
+        "LIFOx3": 1
+      }
+    },
+    {
+      "round": 3,
+      "status": "SAT",
+      "sec": 8.99,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 50,
+      "h_new": 11,
+      "a_new": 50,
+      "c_new": 12,
+      "added_cl": 84323,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 12
+      }
+    },
+    {
+      "round": 4,
+      "status": "SAT",
+      "sec": 15.72,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 8,
+      "h_new": 4,
+      "a_new": 64,
+      "c_new": 18,
+      "added_cl": 37953,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 8,
+        "LIFOx2": 2,
+        "LIFOx4": 1,
+        "LIFOx3": 1
+      }
+    },
+    {
+      "round": 5,
+      "status": "SAT",
+      "sec": 15.03,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 3,
+      "h_new": 0,
+      "a_new": 65,
+      "c_new": 16,
+      "added_cl": 11459,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 3,
+        "LIFOx2": 3,
+        "LIFOx3": 1,
+        "LIFOx4": 1
+      }
+    },
+    {
+      "round": 6,
+      "status": "SAT",
+      "sec": 17.25,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 2,
+      "h_new": 0,
+      "a_new": 29,
+      "c_new": 9,
+      "added_cl": 5307,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 2,
+        "LIFOx2": 1,
+        "LIFOx3": 2
+      }
+    },
+    {
+      "round": 7,
+      "status": "SAT",
+      "sec": 13.85,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 2,
+      "h_new": 0,
+      "a_new": 47,
+      "c_new": 13,
+      "added_cl": 7395,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 2,
+        "LIFOx3": 2,
+        "LIFOx2": 1,
+        "LIFOx4": 1
+      }
+    },
+    {
+      "round": 8,
+      "status": "SAT",
+      "sec": 16.46,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 11,
+      "h_new": 0,
+      "a_new": 26,
+      "c_new": 17,
+      "added_cl": 8366,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 8,
+        "LIFOx3": 3,
+        "LIFOx4": 1
+      }
+    },
+    {
+      "round": 9,
+      "status": "SAT",
+      "sec": 17.09,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 1,
+      "h_new": 1,
+      "a_new": 23,
+      "c_new": 3,
+      "added_cl": 8940,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 1,
+        "LIFOx3": 1
+      }
+    },
+    {
+      "round": 10,
+      "status": "SAT",
+      "sec": 27.36,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 12,
+      "h_new": 4,
+      "a_new": 10,
+      "c_new": 13,
+      "added_cl": 29298,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 11,
+        "LIFOx2": 1
+      }
+    },
+    {
+      "round": 11,
+      "status": "SAT",
+      "sec": 6.68,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 4,
+      "h_new": 0,
+      "a_new": 7,
+      "c_new": 8,
+      "added_cl": 3517,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 4,
+        "LIFOx4": 1,
+        "LIFOx3": 1
+      }
+    },
+    {
+      "round": 12,
+      "status": "SAT",
+      "sec": 37.71,
+      "extras": 16,
+      "z_blocks": [],
+      "p_new": 48,
+      "h_new": 1,
+      "a_new": 188,
+      "c_new": 12,
+      "added_cl": 25309,
+      "oracle_verdict": "CORES",
+      "core_kinds": {
+        "LIFOx1": 12
+      }
+    },
+    {
+      "round": 13,
+      "status": "UNSAT",
+      "sec": 115.68,
+      "pairs": 357,
+      "heights": 29,
+      "rank_arcs": 888,
+      "lifo_cuts": 164,
+      "vars": 349322,
+      "clauses": 1426419
+    }
+  ],
+  "lrat": {
+    "status": "UNSAT",
+    "solve_sec": 113.294,
+    "lrat_bytes": 529633342,
+    "lrat_verify_msg": "LRAT VERIFIED OK: steps=2165053 deletions=2365138 max_id=3591472",
+    "lrat_sha256": "96d06c372b665da4ac365c8063181a9a7ae75e3433594e17dac2feafda896e0f",
+    "upstream_lrat_check_ok": true,
+    "upstream_lrat_check_msg": "c VERIFIED | c Added clauses = 3591472.  Deleted clauses = 2365138.  Max live clauses = 1426420",
+    "dual_verified": true,
+    "cake_lpr_path": null,
+    "cake_lpr_ok": null,
+    "triple_verified": false,
+    "cnf_sha256": "5dff5d72212f2f7326ff132adb7032f9e71915adeecb477a94bf65ccb269e328",
+    "cnf_regenerated_clean": true
+  },
+  "pos_ctrl_k_ub": {
+    "ub": 58,
+    "k_ub": 17,
+    "sol_file": "best_sols_10_6/hybrid1/10-6_2_H+2.sol",
+    "representable": true,
+    "status": "SAT",
+    "sec": 0.38,
+    "ok": true
+  },
+  "artifacts": {
+    "cnf_gz": "v8_10-6-2_k16.cnf.gz",
+    "lrat_gz": "v8_10-6-2_k16.lrat.gz",
+    "keys_json": "keys_v8_10-6-2_k16.json"
+  }
+}

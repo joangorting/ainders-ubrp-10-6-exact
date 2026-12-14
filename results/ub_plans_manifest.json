@@ -1,0 +1,282 @@
+{
+  "10-6-1": {
+    "file": "plans/10-6-1_best.sol",
+    "relocations": 68,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "23282b6bc1b3545dde5e6b9bba5632a9f0274d66c2cb0636afde107e931139a0"
+  },
+  "10-6-2": {
+    "file": "plans/10-6-2_best.sol",
+    "relocations": 58,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "ef44243fce1ed1a1fd84ebc0becce8b7af8c39b404157b365ba2c7d2d68fcd48"
+  },
+  "10-6-3": {
+    "file": "plans/10-6-3_best.sol",
+    "relocations": 67,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "2511f1a3c558a3dcfb7c8dad4246aa377a235f0b5416864a4ebeb0028393d890"
+  },
+  "10-6-4": {
+    "file": "plans/10-6-4_best.sol",
+    "relocations": 69,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "c9034a0de1d3aa9cf0395a45d5ed15ec0630babc76d21e10960fe642429b5873"
+  },
+  "10-6-5": {
+    "file": "plans/10-6-5_best.sol",
+    "relocations": 64,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "9bcd1e301d0e7b51abd765834a86a66f1cef98d85b93ca93c9774aee32a50079"
+  },
+  "10-6-6": {
+    "file": "plans/10-6-6_best.sol",
+    "relocations": 67,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "535e70dcd3a828d2626357ecd1269930c2a97da2ca3cb649bb7006ab71812a72"
+  },
+  "10-6-7": {
+    "file": "plans/10-6-7_best.sol",
+    "relocations": 69,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "a819625e2e1606de9773651d981b3cb1b45bae19a6e80c45c8b1f274ecbf9157"
+  },
+  "10-6-8": {
+    "file": "plans/10-6-8_best.json",
+    "relocations": 67,
+    "format": "v8_realplan_json",
+    "max_h": 12,
+    "sha256": "2ae74a46fededc0baec6e31da1b9681d1e0bfa1e8edd6bc2a1462640983bd3b9"
+  },
+  "10-6-9": {
+    "file": "plans/10-6-9_best.sol",
+    "relocations": 74,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "95bcd1dcd80c0d8fe0b7e1afa86ce501ebd09e6878b8ce802a586d79d422b50c"
+  },
+  "10-6-10": {
+    "file": "plans/10-6-10_best.sol",
+    "relocations": 70,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "f54df3054fb8d6688e3b271afc0fe293bedb5ce2a8c35d89ee27e14ff867fb99"
+  },
+  "10-6-11": {
+    "file": "plans/10-6-11_best.sol",
+    "relocations": 54,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "8ca4bcadaa6a443db500f45a141000c1af34c43fbc7c15b3c13b54b198e89c86"
+  },
+  "10-6-12": {
+    "file": "plans/10-6-12_best.json",
+    "relocations": 61,
+    "format": "v8_realplan_json",
+    "max_h": 12,
+    "sha256": "93318cd37c0af2bc33966c4a7a2212dd4ee47b9f2b58fd8f5b58d754ef6ca5c0"
+  },
+  "10-6-13": {
+    "file": "plans/10-6-13_best.sol",
+    "relocations": 66,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "fe5d2452e028bb4d47a1ea79e63c4b305f1bbedfcaaf259ca0b94457efb921de"
+  },
+  "10-6-14": {
+    "file": "plans/10-6-14_best.sol",
+    "relocations": 65,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "cc4b5ca1cc1442a15e6c688a78669de476d8d36baed492697831f4f9feb3996c"
+  },
+  "10-6-15": {
+    "file": "plans/10-6-15_best.sol",
+    "relocations": 58,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "a7bb14d8dc34f050721da1320789057a5438d005524b5299217cfe8aeddc72f5"
+  },
+  "10-6-16": {
+    "file": "plans/10-6-16_best.json",
+    "relocations": 58,
+    "format": "v8_realplan_json",
+    "max_h": 12,
+    "sha256": "268dab75f5b74e6525af692a28570be8fe36206f68e4d096a0dae6d70ed26855"
+  },
+  "10-6-17": {
+    "file": "plans/10-6-17_best.sol",
+    "relocations": 59,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "5ab705f0b22e55a6a9b76103fa250de8ad18e964e89dc049f7aa0130dd723549"
+  },
+  "10-6-18": {
+    "file": "plans/10-6-18_best.sol",
+    "relocations": 59,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "aec20c4e883a998ec11f4b6a642f209a0a9544040d6a7c23b474750e4b4f0feb"
+  },
+  "10-6-19": {
+    "file": "plans/10-6-19_best.json",
+    "relocations": 61,
+    "format": "v8_realplan_json",
+    "max_h": 12,
+    "sha256": "fddb7a6aeceac97aaad8b858a17fd18bebcafebfe3c9f6c073f3b02d3496821c"
+  },
+  "10-6-20": {
+    "file": "plans/10-6-20_best.sol",
+    "relocations": 70,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "5b6d6e291f7c8211d5a7badc678ef3073661bf94360efe9ff133d073e2c8be25"
+  },
+  "10-6-21": {
+    "file": "plans/10-6-21_best.sol",
+    "relocations": 61,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "6420e014da948e0f184d94ecbfeadad5d7669f9f66258c08231b2e262fbba790"
+  },
+  "10-6-22": {
+    "file": "plans/10-6-22_best.sol",
+    "relocations": 59,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "1c30805d98491bea176e3ce74eadcbd127ee52ef5c8f6f045404aa8d78c33d31"
+  },
+  "10-6-23": {
+    "file": "plans/10-6-23_best.sol",
+    "relocations": 52,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "e8145287533cef52780310347f344acbf90a9ba30a56b7c2e3c2f8421eeca96f"
+  },
+  "10-6-24": {
+    "file": "plans/10-6-24_best.sol",
+    "relocations": 67,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "93f74564e24ef0a55c2069df20215a174a12a6d6553f1bae8dc2f90d44739f34"
+  },
+  "10-6-25": {
+    "file": "plans/10-6-25_best.sol",
+    "relocations": 68,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "5173c084d6a8fd3afc66f3927fb2e61bc93c36bb29add33070a817b378fed95c"
+  },
+  "10-6-26": {
+    "file": "plans/10-6-26_best.sol",
+    "relocations": 61,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "36199f9dd96bdf169ddb37149cfbe428d80562d6b4a43da6f09cb932bef44e2a"
+  },
+  "10-6-27": {
+    "file": "plans/10-6-27_best.sol",
+    "relocations": 69,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "c8b6b2258ac45ec81855aedf47fca17919323991b231700223a9e590d37960a5"
+  },
+  "10-6-28": {
+    "file": "plans/10-6-28_best.sol",
+    "relocations": 62,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "2882e8d5c809f3d7bd969dda43a7719588d955de1bc572913d02bce825586bf8"
+  },
+  "10-6-29": {
+    "file": "plans/10-6-29_best.json",
+    "relocations": 62,
+    "format": "v8_realplan_json",
+    "max_h": 12,
+    "sha256": "550c6b41fc4598dffa84d25d42d312e71af9c69452d55f2b60545ce3ea7bc256"
+  },
+  "10-6-30": {
+    "file": "plans/10-6-30_best.sol",
+    "relocations": 62,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "bf6d65d499701aed216f9b75effbac743ff2c8e53a07262296e548e17a96189f"
+  },
+  "10-6-31": {
+    "file": "plans/10-6-31_best.sol",
+    "relocations": 66,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "96d71c251a3f5fdbd296a6a90e2ecc25c6a9f1933eafafadd053d2445b89948a"
+  },
+  "10-6-32": {
+    "file": "plans/10-6-32_best.sol",
+    "relocations": 66,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "7801d90c784a34034a25cea5e5390939b7976a6590a14a2acddcf0ff3ce9038b"
+  },
+  "10-6-33": {
+    "file": "plans/10-6-33_best.json",
+    "relocations": 65,
+    "format": "v8_realplan_json",
+    "max_h": 12,
+    "sha256": "caa049f1aa36f6c085d94e9e8a3b0a9e7620f800330c281014a4ccfbdfd78e78"
+  },
+  "10-6-34": {
+    "file": "plans/10-6-34_best.sol",
+    "relocations": 79,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "841a15708273330d23c4ebb7c8dd88104723873c5228dfed404b990bf2d276a1"
+  },
+  "10-6-35": {
+    "file": "plans/10-6-35_best.sol",
+    "relocations": 71,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "8ca9166459831928ea4baf5940ea23077cb7d2dae53aa5cabc3f94aaa6c1385d"
+  },
+  "10-6-36": {
+    "file": "plans/10-6-36_best.sol",
+    "relocations": 73,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "34c7c8660f25446b0a1eed8fd56dac573290649deb560d33028ab0466a41e482"
+  },
+  "10-6-37": {
+    "file": "plans/10-6-37_best.json",
+    "relocations": 53,
+    "format": "v8_realplan_json",
+    "max_h": 12,
+    "sha256": "6bc4936602f6bbe2323529f253caaa96839d903dc4dc7979b03490156fbca6c5"
+  },
+  "10-6-38": {
+    "file": "plans/10-6-38_best.sol",
+    "relocations": 65,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "abf3b2f1f3f727b543e9b9120690b2b8e0416543f687148f5f8b68010d99ec83"
+  },
+  "10-6-39": {
+    "file": "plans/10-6-39_best.sol",
+    "relocations": 54,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "7e9003d3a3970904955749866cec19d5caf859d6ac0b108becafef81dba09c32"
+  },
+  "10-6-40": {
+    "file": "plans/10-6-40_best.sol",
+    "relocations": 64,
+    "format": "sol",
+    "max_h": 12,
+    "sha256": "e7a58e6b3ca7a01c61ee0b72ffa88b22069a98a9d76793be216c3cd5ebdc30de"
+  }
+}
